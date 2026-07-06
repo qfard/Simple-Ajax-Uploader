@@ -1,0 +1,5 @@
+.env
+feeds/*.xml
+__pycache__/
+*.pyc
+.venv/
